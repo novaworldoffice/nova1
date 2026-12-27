@@ -1,0 +1,254 @@
+/* فقط در تم تاریک؛ فونت و رنگ‌های تم روشن تغییر نمی‌کنند. */
+html[data-theme="dark"] {
+  --nova-surface: #29232e;
+  --nova-field: #211c26;
+  --nova-hover: #453447;
+  --nova-text: #fbf5fa;
+  --nova-secondary: #e2d4df;
+  --nova-border: #806e83;
+  --nova-focus: #ffb9d2;
+}
+
+/* فیلتر: مشکل عکس از زمینهٔ سفیدِ خود aside است، نه فقط ورودی‌ها. */
+html[data-theme="dark"] body .listing > aside.filters.desktop,
+html[data-theme="dark"] body dialog:has(.filters),
+html[data-theme="dark"] body dialog:has(.filters) > .modal-body,
+html[data-theme="dark"] body dialog .filters {
+  color-scheme: dark;
+  background: var(--nova-surface) !important;
+  color: var(--nova-text);
+  border-color: var(--nova-border);
+}
+
+html[data-theme="dark"] body .listing .filters h2,
+html[data-theme="dark"] body dialog:has(.filters) h2 {
+  color: var(--nova-text);
+}
+
+html[data-theme="dark"] body .filters label {
+  color: var(--nova-secondary);
+}
+
+html[data-theme="dark"] body .filters select,
+html[data-theme="dark"] body .filters input:not([type="checkbox"]) {
+  color-scheme: dark;
+  background-color: var(--nova-field);
+  color: var(--nova-text);
+  border: 1px solid var(--nova-border);
+}
+
+html[data-theme="dark"] body .filters input[type="checkbox"] {
+  color-scheme: dark;
+  accent-color: var(--nova-focus);
+}
+
+/* منوی اصلی: «دسته‌بندی‌ها» button است و بقیه Link هستند.
+   در حالت عادی هیچ‌کدام نباید مستطیل رنگی جداگانه داشته باشند. */
+html[data-theme="dark"] body header .navrow > :is(a, button) {
+  box-sizing: border-box;
+  padding: 0.45rem 0.65rem;
+  background: transparent !important;
+  color: var(--nova-text);
+  border: 1px solid transparent;
+  border-radius: 0.6rem;
+  box-shadow: none;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+html[data-theme="dark"] body header .navrow > :is(a, button):is(:hover, :focus-visible) {
+  background: var(--nova-hover) !important;
+  color: var(--nova-text);
+  border-color: var(--nova-border);
+}
+
+/* ابزارهای سربرگ: حساب، قلب، اعلان، سبد، منو، زبان و تم.
+   فقط اندازهٔ خود ابزار تنظیم می‌شود، نه ترتیب یا جهت گروه. */
+html[data-theme="dark"] body header .tools > :is(a, button) {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  flex: 0 0 auto;
+  gap: 0.25rem;
+  inline-size: auto;
+  min-inline-size: 2.5rem;
+  block-size: 2.5rem;
+  padding: 0 0.45rem;
+  background: var(--nova-surface) !important;
+  color: var(--nova-text);
+  border: 1px solid var(--nova-border);
+  border-radius: 0.65rem;
+  box-shadow: none;
+  text-decoration: none;
+  line-height: 1;
+}
+
+html[data-theme="dark"] body header .tools > :is(a, button):is(:hover, :focus-visible) {
+  background: var(--nova-hover) !important;
+  color: var(--nova-text);
+  border-color: var(--nova-focus);
+}
+
+html[data-theme="dark"] body header .tools > :is(a, button) svg {
+  display: block;
+  flex: none;
+  inline-size: 1.15rem;
+  block-size: 1.15rem;
+  color: inherit;
+  stroke: currentColor;
+}
+
+/* شمارنده داخل دکمهٔ سبد جا می‌گیرد؛ با دو رقمی شدن روی آیکون نمی‌افتد. */
+html[data-theme="dark"] body header .tools > button > b {
+  position: static;
+  transform: none;
+  display: inline-grid;
+  place-items: center;
+  box-sizing: border-box;
+  width: auto;
+  height: auto;
+  min-inline-size: 1.1rem;
+  min-block-size: 1.1rem;
+  padding-inline: 0.2rem;
+  border-radius: 999px;
+  background: var(--nova-focus);
+  color: #351322;
+  font-size: 0.75rem;
+  line-height: 1;
+}
+
+html[data-theme="dark"] body :is(.tools, .navrow, .filters)
+  :is(a, button, input, select):focus-visible {
+  outline: 2px solid var(--nova-focus);
+  outline-offset: 2px;
+}
+
+/* فوتر جدید: چیدمان در هر دو زبان، با رنگ‌های مستقل برای هر تم. */
+footer.nova-footer {
+  --footer-bg: #f7f2f5;
+  --footer-card: #fff;
+  --footer-text: #281f29;
+  --footer-muted: #544953;
+  --footer-border: #cbbbc7;
+  --footer-action: #522640;
+  --footer-on-action: #fff;
+
+  background: var(--footer-bg);
+  color: var(--footer-text);
+  border-block-start: 1px solid var(--footer-border);
+  padding-block: clamp(1.5rem, 4vw, 3rem);
+}
+
+html[data-theme="dark"] footer.nova-footer {
+  --footer-bg: #201b24;
+  --footer-card: #2d2631;
+  --footer-text: #fbf5fa;
+  --footer-muted: #e0d1dc;
+  --footer-border: #806e83;
+  --footer-action: #ffc2d7;
+  --footer-on-action: #351322;
+  color-scheme: dark;
+}
+
+footer.nova-footer .nova-footer-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr));
+  align-items: start;
+  gap: clamp(1.25rem, 4vw, 3rem);
+}
+
+footer.nova-footer :is(h2, p, label, a, small) {
+  color: inherit;
+}
+
+footer.nova-footer h2 {
+  margin: 0 0 0.6rem;
+  font-size: 1.15rem;
+}
+
+footer.nova-footer p {
+  margin: 0.4rem 0 0.8rem;
+  color: var(--footer-muted);
+  line-height: 1.7;
+}
+
+footer.nova-footer .nova-footer-links {
+  display: grid;
+  justify-items: start;
+  gap: 0.5rem;
+}
+
+footer.nova-footer .nova-footer-links a {
+  background: transparent;
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+
+footer.nova-footer .nova-newsletter {
+  padding: 1rem;
+  background: var(--footer-card);
+  color: var(--footer-text);
+  border: 1px solid var(--footer-border);
+  border-radius: 0.85rem;
+}
+
+footer.nova-footer .nova-newsletter form {
+  display: grid;
+  gap: 0.55rem;
+}
+
+footer.nova-footer .nova-newsletter input {
+  box-sizing: border-box;
+  width: 100%;
+  min-width: 0;
+  min-height: 2.65rem;
+  padding-inline: 0.75rem;
+  background: var(--footer-bg);
+  color: var(--footer-text);
+  border: 1px solid var(--footer-border);
+  border-radius: 0.5rem;
+  font: inherit;
+}
+
+footer.nova-footer button {
+  justify-self: start;
+  min-height: 2.5rem;
+  padding: 0.45rem 0.9rem;
+  border: 1px solid var(--footer-action);
+  border-radius: 0.55rem;
+  background: var(--footer-action);
+  color: var(--footer-on-action);
+  font: inherit;
+  cursor: pointer;
+}
+
+footer.nova-footer button:hover {
+  text-decoration: underline;
+}
+
+footer.nova-footer :is(a, input, button):focus-visible {
+  outline: 2px solid var(--footer-text);
+  outline-offset: 3px;
+}
+
+footer.nova-footer .nova-footer-bottom {
+  margin-block-start: 1.25rem;
+  padding-block-start: 1rem;
+  border-block-start: 1px solid var(--footer-border);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+/* ظاهر نوار را پنهان کن، نه خودِ اسکرول افقی را. */
+.nova-trending .shelf {
+  scrollbar-width: none;
+}
+
+.nova-trending .shelf::-webkit-scrollbar {
+  display: none;
+}/* فقط نوار اسکرول بخش «محبوب این روزها» را پنهان کن. */
+
+

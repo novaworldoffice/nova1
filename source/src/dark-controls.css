@@ -1,0 +1,173 @@
+/* src/dark-controls.css */
+
+html[data-theme="dark"] {
+  color-scheme: dark;
+
+  /* متغیرهای مورد استفاده در styles.base.css */
+  --ink: #faf2f7;
+  --secondary: #e8dce5;
+  --muted: #d4c3d0;
+  --accent: #ffb5cc;
+  --accent-hover: #ffd0df;
+  --page: #17131b;
+  --surface: #241f29;
+  --border: #514356;
+  --soft: #382a3c;
+  --success: #a5e1b2;
+  --warning: #ffdb9b;
+  --danger: #ffb6bb;
+  --shadow: 0 6px 24px rgb(0 0 0 / 30%);
+
+  --dark-control-bg: #302736;
+  --dark-control-text: #fff3fa;
+  --dark-control-line: #8f7890;
+  --dark-hover-bg: #51364e;
+  --dark-hover-text: #fff0f6;
+  --dark-hover-line: #e5a2bb;
+  --dark-primary-bg: #ffb5cc;
+  --dark-primary-hover: #ffd0df;
+  --dark-primary-text: #321122;
+  --dark-focus: #ffcadb;
+}
+
+/* عنوان‌های فرعی، برچسب فرم و پیوندهای متنی */
+html[data-theme="dark"] body :is(.lead, .kicker, label:not(.check)) {
+  color: var(--muted);
+}
+
+html[data-theme="dark"] body .text-link {
+  color: var(--accent);
+}
+
+html[data-theme="dark"] body .text-link:is(:hover, :focus-visible) {
+  color: var(--accent-hover);
+}
+
+html[data-theme="dark"] body .skip:focus {
+  background: var(--dark-control-bg);
+  color: var(--dark-control-text);
+  inset-inline-start: 8px;
+  inset-inline-end: auto;
+  left: auto;
+}
+
+/* جست‌وجو: جای آیکون و فضای متن در هر دو جهت صفحه */
+html[data-theme="dark"] body .search > input {
+  padding-inline-start: 11px;
+  padding-inline-end: 48px;
+  padding-left: 11px;
+  padding-right: 48px;
+}
+
+html[data-theme="dark"][dir="rtl"] body .search > input {
+  padding-left: 48px;
+  padding-right: 11px;
+}
+
+html[data-theme="dark"] body .search > button {
+  right: auto;
+  inset-inline-end: 1px;
+}
+
+/* دکمه‌های عادی، ابزارهای سربرگ، نتایج جست‌وجو و کارت دسته‌بندی */
+html[data-theme="dark"] body :is(
+  button,
+  .btn,
+  .tools > a,
+  .navrow > a,
+  .suggest > a,
+  .categories > a,
+  .menu-grid > a,
+  .directory-card
+):not(:is(.primary, .light)) {
+  background-color: var(--dark-control-bg);
+  color: var(--dark-control-text);
+  border-color: var(--dark-control-line);
+}
+
+html[data-theme="dark"] body :is(
+  button,
+  .btn,
+  .tools > a,
+  .navrow > a,
+  .suggest > a,
+  .categories > a,
+  .menu-grid > a,
+  .directory-card
+):not(:is(.primary, .light, :disabled, [aria-disabled="true"])):is(
+  :hover,
+  :focus-visible,
+  :active,
+  [aria-pressed="true"],
+  [aria-current="page"]
+) {
+  background-color: var(--dark-hover-bg);
+  color: var(--dark-hover-text);
+  border-color: var(--dark-hover-line);
+}
+
+/* دکمه‌های اصلی و دکمه‌های روشن روی بنر */
+html[data-theme="dark"] body :is(button, .btn):is(.primary, .light) {
+  background-color: var(--dark-primary-bg);
+  color: var(--dark-primary-text);
+  border-color: var(--dark-primary-bg);
+}
+
+html[data-theme="dark"] body :is(button, .btn):is(.primary, .light)
+  :is(span, small, strong) {
+  color: inherit;
+}
+
+html[data-theme="dark"] body :is(button, .btn):is(.primary, .light)
+  :is(.lucide) {
+  color: inherit;
+  stroke: currentColor;
+}
+
+html[data-theme="dark"] body :is(button, .btn):is(.primary, .light):not(
+  :is(:disabled, [aria-disabled="true"])
+):is(:hover, :focus-visible, :active) {
+  background-color: var(--dark-primary-hover);
+  color: var(--dark-primary-text);
+  border-color: var(--dark-primary-hover);
+}
+
+/* آیکون Lucide همان رنگ متن دکمه را می‌گیرد. */
+html[data-theme="dark"] body :is(
+  button,
+  .btn,
+  .tools > a,
+  .navrow > a,
+  .suggest > a
+) .lucide {
+  color: inherit;
+  stroke: currentColor;
+}
+
+/* متن فرعی نتیجه و شمارندهٔ سبد */
+html[data-theme="dark"] body .suggest > a small {
+  color: inherit;
+}
+
+html[data-theme="dark"] body .tools > button > b {
+  background-color: var(--dark-primary-bg);
+  color: var(--dark-primary-text);
+  padding-inline: 0.3em;
+  border-radius: 999px;
+}
+
+/* نوشتهٔ روی تصویر قهرمان صفحه، مستقل از روشنایی عکس */
+html[data-theme="dark"] body .hero-art > span {
+  background-color: #241f29;
+  color: #fff3fa;
+  padding: 0.3em 0.7em;
+  border-radius: 999px;
+}
+
+/* کادر فوکوس برای پیمایش با صفحه‌کلید */
+html[data-theme="dark"] body :is(
+  a, button, input, select, textarea, summary, [tabindex]
+):focus-visible {
+  outline: 2px solid var(--dark-focus);
+  outline-offset: 3px;
+}

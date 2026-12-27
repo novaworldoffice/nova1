@@ -1,0 +1,2265 @@
+[
+  {
+    "id": "nv-78",
+    "name": "Apple MacBook Pro 14 Inch Space Grey",
+    "category": "Electronics",
+    "brand": "Apple",
+    "price": 574000000,
+    "was": 602240000,
+    "stock": 18,
+    "rating": 3.65,
+    "count": 3,
+    "images": [
+      "media/nv-78-0.webp",
+      "media/nv-78-1.webp",
+      "media/nv-78-2.webp"
+    ],
+    "description": "The MacBook Pro 14 Inch in Space Grey is a powerful and sleek laptop, featuring Apple's M1 Pro chip for exceptional performance and a stunning Retina display.",
+    "variants": [
+      "Standard"
+    ],
+    "specs": {
+      "SKU": "LAP-APP-APP-078",
+      "Weight": "9 kg",
+      "Collection": "Electronics"
+    },
+    "reviews": [
+      {
+        "name": "Hazel Evans",
+        "text": "Very happy with my purchase!",
+        "stars": 5
+      },
+      {
+        "name": "Christopher West",
+        "text": "Very happy with my purchase!",
+        "stars": 5
+      },
+      {
+        "name": "Aubrey Garcia",
+        "text": "Very satisfied!",
+        "stars": 4
+      }
+    ],
+    "tag": "Editor's pick",
+    "fa": {
+      "version": 1,
+      "sourceKey": "[\"Apple MacBook Pro 14 Inch Space Grey\",\"Apple\",\"Electronics\",\"Editor's pick\",\"The MacBook Pro 14 Inch in Space Grey is a powerful and sleek laptop, featuring Apple's M1 Pro chip for exceptional performance and a stunning Retina display.\",[\"Standard\"],[[\"SKU\",\"LAP-APP-APP-078\"],[\"Weight\",\"9 kg\"],[\"Collection\",\"Electronics\"]],[[\"Hazel Evans\",\"Very happy with my purchase!\",5],[\"Christopher West\",\"Very happy with my purchase!\",5],[\"Aubrey Garcia\",\"Very satisfied!\",4]]]",
+      "name": "لپ‌تاپ Apple MacBook Pro چهارده اینچی خاکستری",
+      "description": "مک‌بوک پرو ۱۴ اینچی خاکستری، لپ‌تاپی قدرتمند و خوش‌ساخت با تراشهٔ M1 Pro اپل است که عملکردی فوق‌العاده و نمایشگر رتینای چشم‌نوازی دارد.",
+      "category": "کالای دیجیتال",
+      "tag": "منتخب نووا",
+      "variants": [
+        {
+          "value": "Standard",
+          "label": "استاندارد"
+        }
+      ],
+      "specs": [
+        {
+          "key": "SKU",
+          "label": "شناسهٔ کالا",
+          "value": "LAP-APP-APP-078"
+        },
+        {
+          "key": "Weight",
+          "label": "وزن",
+          "value": "۹ کیلوگرم"
+        },
+        {
+          "key": "Collection",
+          "label": "دسته‌بندی",
+          "value": "کالای دیجیتال"
+        }
+      ],
+      "reviews": [
+        {
+          "sourceName": "Hazel Evans",
+          "sourceText": "Very happy with my purchase!",
+          "sourceStars": 5,
+          "name": "Hazel Evans",
+          "text": "از خریدم خیلی راضی‌ام!"
+        },
+        {
+          "sourceName": "Christopher West",
+          "sourceText": "Very happy with my purchase!",
+          "sourceStars": 5,
+          "name": "Christopher West",
+          "text": "از خریدم خیلی راضی‌ام!"
+        },
+        {
+          "sourceName": "Aubrey Garcia",
+          "sourceText": "Very satisfied!",
+          "sourceStars": 4,
+          "name": "Aubrey Garcia",
+          "text": "خیلی راضی‌ام!"
+        }
+      ]
+    }
+  },
+  {
+    "id": "nv-159",
+    "name": "iPad Mini 2021 Starlight",
+    "category": "Electronics",
+    "brand": "Apple",
+    "price": 143500000,
+    "was": 148920000,
+    "stock": 18,
+    "rating": 3.18,
+    "count": 3,
+    "images": [
+      "media/nv-159-0.webp",
+      "media/nv-159-1.webp",
+      "media/nv-159-2.webp"
+    ],
+    "description": "The iPad Mini 2021 in Starlight is a compact and powerful tablet from Apple. Featuring a stunning Retina display, powerful A-series chip, and a sleek design, it offers a premium tablet experience.",
+    "variants": [
+      "Standard"
+    ],
+    "specs": {
+      "SKU": "TAB-APP-IPA-159",
+      "Weight": "5 kg",
+      "Collection": "Electronics"
+    },
+    "reviews": [
+      {
+        "name": "Eleanor Collins",
+        "text": "Highly impressed!",
+        "stars": 4
+      },
+      {
+        "name": "Leo Rivera",
+        "text": "Very happy with my purchase!",
+        "stars": 5
+      },
+      {
+        "name": "Carter Rivera",
+        "text": "Would buy again!",
+        "stars": 4
+      }
+    ],
+    "tag": "Best seller",
+    "fa": {
+      "version": 1,
+      "sourceKey": "[\"iPad Mini 2021 Starlight\",\"Apple\",\"Electronics\",\"Best seller\",\"The iPad Mini 2021 in Starlight is a compact and powerful tablet from Apple. Featuring a stunning Retina display, powerful A-series chip, and a sleek design, it offers a premium tablet experience.\",[\"Standard\"],[[\"SKU\",\"TAB-APP-IPA-159\"],[\"Weight\",\"5 kg\"],[\"Collection\",\"Electronics\"]],[[\"Eleanor Collins\",\"Highly impressed!\",4],[\"Leo Rivera\",\"Very happy with my purchase!\",5],[\"Carter Rivera\",\"Would buy again!\",4]]]",
+      "name": "تبلت Apple iPad Mini مدل ۲۰۲۱ رنگ استارلایت",
+      "description": "آی‌پد مینی ۲۰۲۱ رنگ استارلایت، تبلتی جمع‌وجور و قدرتمند از اپل است؛ با نمایشگر رتینای چشم‌نواز، تراشهٔ قدرتمند سری A و طراحی شیک، تجربه‌ای درجه‌یک از تبلت ارائه می‌دهد.",
+      "category": "کالای دیجیتال",
+      "tag": "پرفروش",
+      "variants": [
+        {
+          "value": "Standard",
+          "label": "استاندارد"
+        }
+      ],
+      "specs": [
+        {
+          "key": "SKU",
+          "label": "شناسهٔ کالا",
+          "value": "TAB-APP-IPA-159"
+        },
+        {
+          "key": "Weight",
+          "label": "وزن",
+          "value": "۵ کیلوگرم"
+        },
+        {
+          "key": "Collection",
+          "label": "دسته‌بندی",
+          "value": "کالای دیجیتال"
+        }
+      ],
+      "reviews": [
+        {
+          "sourceName": "Eleanor Collins",
+          "sourceText": "Highly impressed!",
+          "sourceStars": 4,
+          "name": "Eleanor Collins",
+          "text": "خیلی تحت تأثیر قرار گرفتم!"
+        },
+        {
+          "sourceName": "Leo Rivera",
+          "sourceText": "Very happy with my purchase!",
+          "sourceStars": 5,
+          "name": "Leo Rivera",
+          "text": "از خریدم خیلی راضی‌ام!"
+        },
+        {
+          "sourceName": "Carter Rivera",
+          "sourceText": "Would buy again!",
+          "sourceStars": 4,
+          "name": "Carter Rivera",
+          "text": "دوباره هم می‌خرم!"
+        }
+      ]
+    }
+  },
+  {
+    "id": "nv-79",
+    "name": "Asus Zenbook Pro Dual Screen Laptop",
+    "category": "Electronics",
+    "brand": "Asus",
+    "price": 516600000,
+    "was": 581360000,
+    "stock": 18,
+    "rating": 3.95,
+    "count": 3,
+    "images": [
+      "media/nv-79-0.webp",
+      "media/nv-79-1.webp",
+      "media/nv-79-2.webp"
+    ],
+    "description": "The Asus Zenbook Pro Dual Screen Laptop is a high-performance device with dual screens, providing productivity and versatility for creative professionals.",
+    "variants": [
+      "Standard"
+    ],
+    "specs": {
+      "SKU": "LAP-ASU-ASU-079",
+      "Weight": "9 kg",
+      "Collection": "Electronics"
+    },
+    "reviews": [
+      {
+        "name": "Michael Johnson",
+        "text": "Very happy with my purchase!",
+        "stars": 4
+      },
+      {
+        "name": "Zoe Bennett",
+        "text": "Highly recommended!",
+        "stars": 5
+      },
+      {
+        "name": "Mila Hernandez",
+        "text": "Very satisfied!",
+        "stars": 4
+      }
+    ],
+    "tag": "New arrival",
+    "fa": {
+      "version": 1,
+      "sourceKey": "[\"Asus Zenbook Pro Dual Screen Laptop\",\"Asus\",\"Electronics\",\"New arrival\",\"The Asus Zenbook Pro Dual Screen Laptop is a high-performance device with dual screens, providing productivity and versatility for creative professionals.\",[\"Standard\"],[[\"SKU\",\"LAP-ASU-ASU-079\"],[\"Weight\",\"9 kg\"],[\"Collection\",\"Electronics\"]],[[\"Michael Johnson\",\"Very happy with my purchase!\",4],[\"Zoe Bennett\",\"Highly recommended!\",5],[\"Mila Hernandez\",\"Very satisfied!\",4]]]",
+      "name": "لپ‌تاپ دوسفحه‌ای Asus Zenbook Pro",
+      "description": "لپ‌تاپ دوسفحه‌ای ایسوس زن‌بوک پرو دستگاهی پرقدرت با دو نمایشگر است که برای حرفه‌ای‌های خلاق، بهره‌وری و انعطاف زیادی فراهم می‌کند.",
+      "category": "کالای دیجیتال",
+      "tag": "تازه‌رسیده",
+      "variants": [
+        {
+          "value": "Standard",
+          "label": "استاندارد"
+        }
+      ],
+      "specs": [
+        {
+          "key": "SKU",
+          "label": "شناسهٔ کالا",
+          "value": "LAP-ASU-ASU-079"
+        },
+        {
+          "key": "Weight",
+          "label": "وزن",
+          "value": "۹ کیلوگرم"
+        },
+        {
+          "key": "Collection",
+          "label": "دسته‌بندی",
+          "value": "کالای دیجیتال"
+        }
+      ],
+      "reviews": [
+        {
+          "sourceName": "Michael Johnson",
+          "sourceText": "Very happy with my purchase!",
+          "sourceStars": 4,
+          "name": "Michael Johnson",
+          "text": "از خریدم خیلی راضی‌ام!"
+        },
+        {
+          "sourceName": "Zoe Bennett",
+          "sourceText": "Highly recommended!",
+          "sourceStars": 5,
+          "name": "Zoe Bennett",
+          "text": "شدیداً پیشنهادش می‌کنم!"
+        },
+        {
+          "sourceName": "Mila Hernandez",
+          "sourceText": "Very satisfied!",
+          "sourceStars": 4,
+          "name": "Mila Hernandez",
+          "text": "خیلی راضی‌ام!"
+        }
+      ]
+    }
+  },
+  {
+    "id": "nv-160",
+    "name": "Samsung Galaxy Tab S8 Plus Grey",
+    "category": "Electronics",
+    "brand": "Samsung",
+    "price": 172200000,
+    "was": 198640000,
+    "stock": 18,
+    "rating": 4.68,
+    "count": 3,
+    "images": [
+      "media/nv-160-0.webp",
+      "media/nv-160-1.webp",
+      "media/nv-160-2.webp"
+    ],
+    "description": "The Samsung Galaxy Tab S8 Plus in Grey is a high-performance Android tablet by Samsung. With a large AMOLED display, powerful processor, and S Pen support, it's ideal for productivity and entertainment.",
+    "variants": [
+      "Standard"
+    ],
+    "specs": {
+      "SKU": "TAB-SAM-SAM-160",
+      "Weight": "1 kg",
+      "Collection": "Electronics"
+    },
+    "reviews": [
+      {
+        "name": "Christopher West",
+        "text": "Highly impressed!",
+        "stars": 5
+      },
+      {
+        "name": "Owen Sullivan",
+        "text": "Disappointing product!",
+        "stars": 2
+      },
+      {
+        "name": "Aria Roberts",
+        "text": "Very disappointed!",
+        "stars": 2
+      }
+    ],
+    "tag": "Popular",
+    "fa": {
+      "version": 1,
+      "sourceKey": "[\"Samsung Galaxy Tab S8 Plus Grey\",\"Samsung\",\"Electronics\",\"Popular\",\"The Samsung Galaxy Tab S8 Plus in Grey is a high-performance Android tablet by Samsung. With a large AMOLED display, powerful processor, and S Pen support, it's ideal for productivity and entertainment.\",[\"Standard\"],[[\"SKU\",\"TAB-SAM-SAM-160\"],[\"Weight\",\"1 kg\"],[\"Collection\",\"Electronics\"]],[[\"Christopher West\",\"Highly impressed!\",5],[\"Owen Sullivan\",\"Disappointing product!\",2],[\"Aria Roberts\",\"Very disappointed!\",2]]]",
+      "name": "تبلت Samsung Galaxy Tab S8 Plus خاکستری",
+      "description": "گلکسی تب S8 پلاس خاکستری، تبلت اندرویدی پرقدرت سامسونگ با نمایشگر بزرگ AMOLED، پردازندهٔ قوی و پشتیبانی از قلم S Pen است؛ مناسب کار و سرگرمی.",
+      "category": "کالای دیجیتال",
+      "tag": "محبوب",
+      "variants": [
+        {
+          "value": "Standard",
+          "label": "استاندارد"
+        }
+      ],
+      "specs": [
+        {
+          "key": "SKU",
+          "label": "شناسهٔ کالا",
+          "value": "TAB-SAM-SAM-160"
+        },
+        {
+          "key": "Weight",
+          "label": "وزن",
+          "value": "۱ کیلوگرم"
+        },
+        {
+          "key": "Collection",
+          "label": "دسته‌بندی",
+          "value": "کالای دیجیتال"
+        }
+      ],
+      "reviews": [
+        {
+          "sourceName": "Christopher West",
+          "sourceText": "Highly impressed!",
+          "sourceStars": 5,
+          "name": "Christopher West",
+          "text": "خیلی تحت تأثیر قرار گرفتم!"
+        },
+        {
+          "sourceName": "Owen Sullivan",
+          "sourceText": "Disappointing product!",
+          "sourceStars": 2,
+          "name": "Owen Sullivan",
+          "text": "محصول ناامیدکننده‌ای بود!"
+        },
+        {
+          "sourceName": "Aria Roberts",
+          "sourceText": "Very disappointed!",
+          "sourceStars": 2,
+          "name": "Aria Roberts",
+          "text": "خیلی ناامید شدم!"
+        }
+      ]
+    }
+  },
+  {
+    "id": "nv-83",
+    "name": "Blue & Black Check Shirt",
+    "category": "Fashion",
+    "brand": "Fashion Trends",
+    "price": 8607000,
+    "was": 10168000,
+    "stock": 18,
+    "rating": 3.64,
+    "count": 3,
+    "images": [
+      "media/nv-83-0.webp",
+      "media/nv-83-1.webp",
+      "media/nv-83-2.webp"
+    ],
+    "description": "The Blue & Black Check Shirt is a stylish and comfortable men's shirt featuring a classic check pattern. Made from high-quality fabric, it's suitable for both casual and semi-formal occasions.",
+    "variants": [
+      "S",
+      "M",
+      "L"
+    ],
+    "specs": {
+      "SKU": "MEN-FAS-BLU-083",
+      "Weight": "4 kg",
+      "Collection": "Fashion"
+    },
+    "reviews": [
+      {
+        "name": "Logan Lee",
+        "text": "Waste of money!",
+        "stars": 1
+      },
+      {
+        "name": "Zachary Lee",
+        "text": "Very satisfied!",
+        "stars": 5
+      },
+      {
+        "name": "Aurora Rodriguez",
+        "text": "Fast shipping!",
+        "stars": 4
+      }
+    ],
+    "tag": "Editor's pick",
+    "fa": {
+      "version": 1,
+      "sourceKey": "[\"Blue & Black Check Shirt\",\"Fashion Trends\",\"Fashion\",\"Editor's pick\",\"The Blue & Black Check Shirt is a stylish and comfortable men's shirt featuring a classic check pattern. Made from high-quality fabric, it's suitable for both casual and semi-formal occasions.\",[\"S\",\"M\",\"L\"],[[\"SKU\",\"MEN-FAS-BLU-083\"],[\"Weight\",\"4 kg\"],[\"Collection\",\"Fashion\"]],[[\"Logan Lee\",\"Waste of money!\",1],[\"Zachary Lee\",\"Very satisfied!\",5],[\"Aurora Rodriguez\",\"Fast shipping!\",4]]]",
+      "name": "پیراهن چهارخانهٔ آبی و مشکی مردانه",
+      "description": "پیراهن چهارخانهٔ آبی و مشکی، پیراهنی شیک و راحت با طرح کلاسیک چهارخانه است. پارچهٔ باکیفیت آن برای موقعیت‌های روزمره و نیمه‌رسمی مناسب است.",
+      "category": "پوشاک و مد",
+      "tag": "منتخب نووا",
+      "variants": [
+        {
+          "value": "S",
+          "label": "کوچک (S)"
+        },
+        {
+          "value": "M",
+          "label": "متوسط (M)"
+        },
+        {
+          "value": "L",
+          "label": "بزرگ (L)"
+        }
+      ],
+      "specs": [
+        {
+          "key": "SKU",
+          "label": "شناسهٔ کالا",
+          "value": "MEN-FAS-BLU-083"
+        },
+        {
+          "key": "Weight",
+          "label": "وزن",
+          "value": "۴ کیلوگرم"
+        },
+        {
+          "key": "Collection",
+          "label": "دسته‌بندی",
+          "value": "پوشاک و مد"
+        }
+      ],
+      "reviews": [
+        {
+          "sourceName": "Logan Lee",
+          "sourceText": "Waste of money!",
+          "sourceStars": 1,
+          "name": "Logan Lee",
+          "text": "پولم هدر رفت!"
+        },
+        {
+          "sourceName": "Zachary Lee",
+          "sourceText": "Very satisfied!",
+          "sourceStars": 5,
+          "name": "Zachary Lee",
+          "text": "خیلی راضی‌ام!"
+        },
+        {
+          "sourceName": "Aurora Rodriguez",
+          "sourceText": "Fast shipping!",
+          "sourceStars": 4,
+          "name": "Aurora Rodriguez",
+          "text": "ارسال سریع بود!"
+        }
+      ]
+    }
+  },
+  {
+    "id": "nv-177",
+    "name": "Black Women's Gown",
+    "category": "Fashion",
+    "brand": "NOVA Selection",
+    "price": 37310000,
+    "was": 41680000,
+    "stock": 18,
+    "rating": 3.64,
+    "count": 3,
+    "images": [
+      "media/nv-177-0.webp",
+      "media/nv-177-1.webp",
+      "media/nv-177-2.webp"
+    ],
+    "description": "The Black Women's Gown is an elegant and timeless evening gown. With a sleek black design, it's perfect for formal events and special occasions, exuding sophistication and style.",
+    "variants": [
+      "S",
+      "M",
+      "L"
+    ],
+    "specs": {
+      "SKU": "WOM-BRD-BLA-177",
+      "Weight": "2 kg",
+      "Collection": "Fashion"
+    },
+    "reviews": [
+      {
+        "name": "Ethan Fletcher",
+        "text": "Great value for money!",
+        "stars": 4
+      },
+      {
+        "name": "Julian Newton",
+        "text": "Very dissatisfied!",
+        "stars": 3
+      },
+      {
+        "name": "Savannah Gomez",
+        "text": "Very satisfied!",
+        "stars": 5
+      }
+    ],
+    "tag": "Best seller",
+    "fa": {
+      "version": 1,
+      "sourceKey": "[\"Black Women's Gown\",\"NOVA Selection\",\"Fashion\",\"Best seller\",\"The Black Women's Gown is an elegant and timeless evening gown. With a sleek black design, it's perfect for formal events and special occasions, exuding sophistication and style.\",[\"S\",\"M\",\"L\"],[[\"SKU\",\"WOM-BRD-BLA-177\"],[\"Weight\",\"2 kg\"],[\"Collection\",\"Fashion\"]],[[\"Ethan Fletcher\",\"Great value for money!\",4],[\"Julian Newton\",\"Very dissatisfied!\",3],[\"Savannah Gomez\",\"Very satisfied!\",5]]]",
+      "name": "لباس مجلسی مشکی زنانه",
+      "description": "لباس مجلسی مشکی زنانه، انتخابی شیک و همیشگی برای مهمانی‌های رسمی و مناسبت‌های خاص است و ظاهری آراسته و باوقار می‌سازد.",
+      "category": "پوشاک و مد",
+      "tag": "پرفروش",
+      "variants": [
+        {
+          "value": "S",
+          "label": "کوچک (S)"
+        },
+        {
+          "value": "M",
+          "label": "متوسط (M)"
+        },
+        {
+          "value": "L",
+          "label": "بزرگ (L)"
+        }
+      ],
+      "specs": [
+        {
+          "key": "SKU",
+          "label": "شناسهٔ کالا",
+          "value": "WOM-BRD-BLA-177"
+        },
+        {
+          "key": "Weight",
+          "label": "وزن",
+          "value": "۲ کیلوگرم"
+        },
+        {
+          "key": "Collection",
+          "label": "دسته‌بندی",
+          "value": "پوشاک و مد"
+        }
+      ],
+      "reviews": [
+        {
+          "sourceName": "Ethan Fletcher",
+          "sourceText": "Great value for money!",
+          "sourceStars": 4,
+          "name": "Ethan Fletcher",
+          "text": "نسبت به قیمتش عالیه!"
+        },
+        {
+          "sourceName": "Julian Newton",
+          "sourceText": "Very dissatisfied!",
+          "sourceStars": 3,
+          "name": "Julian Newton",
+          "text": "خیلی ناراضی‌ام!"
+        },
+        {
+          "sourceName": "Savannah Gomez",
+          "sourceText": "Very satisfied!",
+          "sourceStars": 5,
+          "name": "Savannah Gomez",
+          "text": "خیلی راضی‌ام!"
+        }
+      ]
+    }
+  },
+  {
+    "id": "nv-84",
+    "name": "Gigabyte Aorus Men Tshirt",
+    "category": "Fashion",
+    "brand": "Gigabyte",
+    "price": 7172000,
+    "was": 7241000,
+    "stock": 18,
+    "rating": 3.18,
+    "count": 3,
+    "images": [
+      "media/nv-84-0.webp",
+      "media/nv-84-1.webp",
+      "media/nv-84-2.webp"
+    ],
+    "description": "The Gigabyte Aorus Men Tshirt is a cool and casual shirt for gaming enthusiasts. With the Aorus logo and sleek design, it's perfect for expressing your gaming style.",
+    "variants": [
+      "S",
+      "M",
+      "L"
+    ],
+    "specs": {
+      "SKU": "MEN-GIG-GIG-084",
+      "Weight": "4 kg",
+      "Collection": "Fashion"
+    },
+    "reviews": [
+      {
+        "name": "Amelia Perez",
+        "text": "Excellent quality!",
+        "stars": 5
+      },
+      {
+        "name": "Tyler Davis",
+        "text": "Awesome product!",
+        "stars": 5
+      },
+      {
+        "name": "Harper King",
+        "text": "Disappointing product!",
+        "stars": 1
+      }
+    ],
+    "tag": "New arrival",
+    "fa": {
+      "version": 1,
+      "sourceKey": "[\"Gigabyte Aorus Men Tshirt\",\"Gigabyte\",\"Fashion\",\"New arrival\",\"The Gigabyte Aorus Men Tshirt is a cool and casual shirt for gaming enthusiasts. With the Aorus logo and sleek design, it's perfect for expressing your gaming style.\",[\"S\",\"M\",\"L\"],[[\"SKU\",\"MEN-GIG-GIG-084\"],[\"Weight\",\"4 kg\"],[\"Collection\",\"Fashion\"]],[[\"Amelia Perez\",\"Excellent quality!\",5],[\"Tyler Davis\",\"Awesome product!\",5],[\"Harper King\",\"Disappointing product!\",1]]]",
+      "name": "تی‌شرت مردانهٔ Gigabyte Aorus",
+      "description": "تی‌شرت مردانهٔ گیگابایت آئوروس، لباسی خنک و روزمره برای علاقه‌مندان به بازی است؛ با لوگوی آئوروس و طراحی شیک، سبک گیمینگ شما را نشان می‌دهد.",
+      "category": "پوشاک و مد",
+      "tag": "تازه‌رسیده",
+      "variants": [
+        {
+          "value": "S",
+          "label": "کوچک (S)"
+        },
+        {
+          "value": "M",
+          "label": "متوسط (M)"
+        },
+        {
+          "value": "L",
+          "label": "بزرگ (L)"
+        }
+      ],
+      "specs": [
+        {
+          "key": "SKU",
+          "label": "شناسهٔ کالا",
+          "value": "MEN-GIG-GIG-084"
+        },
+        {
+          "key": "Weight",
+          "label": "وزن",
+          "value": "۴ کیلوگرم"
+        },
+        {
+          "key": "Collection",
+          "label": "دسته‌بندی",
+          "value": "پوشاک و مد"
+        }
+      ],
+      "reviews": [
+        {
+          "sourceName": "Amelia Perez",
+          "sourceText": "Excellent quality!",
+          "sourceStars": 5,
+          "name": "Amelia Perez",
+          "text": "کیفیت عالی!"
+        },
+        {
+          "sourceName": "Tyler Davis",
+          "sourceText": "Awesome product!",
+          "sourceStars": 5,
+          "name": "Tyler Davis",
+          "text": "محصول فوق‌العاده‌ایه!"
+        },
+        {
+          "sourceName": "Harper King",
+          "sourceText": "Disappointing product!",
+          "sourceStars": 1,
+          "name": "Harper King",
+          "text": "محصول ناامیدکننده‌ای بود!"
+        }
+      ]
+    }
+  },
+  {
+    "id": "nv-178",
+    "name": "Corset Leather With Skirt",
+    "category": "Fashion",
+    "brand": "NOVA Selection",
+    "price": 25830000,
+    "was": 30840000,
+    "stock": 18,
+    "rating": 3.05,
+    "count": 3,
+    "images": [
+      "media/nv-178-0.webp",
+      "media/nv-178-1.webp",
+      "media/nv-178-2.webp"
+    ],
+    "description": "The Corset Leather With Skirt is a bold and edgy ensemble that combines a stylish corset with a matching skirt. Ideal for fashion-forward individuals, it makes a statement at any event.",
+    "variants": [
+      "S",
+      "M",
+      "L"
+    ],
+    "specs": {
+      "SKU": "WOM-BRD-COR-178",
+      "Weight": "1 kg",
+      "Collection": "Fashion"
+    },
+    "reviews": [
+      {
+        "name": "Natalie Price",
+        "text": "Very happy with my purchase!",
+        "stars": 5
+      },
+      {
+        "name": "Sophia Jones",
+        "text": "Highly recommended!",
+        "stars": 4
+      },
+      {
+        "name": "Leo Rivera",
+        "text": "Highly recommended!",
+        "stars": 4
+      }
+    ],
+    "tag": "Popular",
+    "fa": {
+      "version": 1,
+      "sourceKey": "[\"Corset Leather With Skirt\",\"NOVA Selection\",\"Fashion\",\"Popular\",\"The Corset Leather With Skirt is a bold and edgy ensemble that combines a stylish corset with a matching skirt. Ideal for fashion-forward individuals, it makes a statement at any event.\",[\"S\",\"M\",\"L\"],[[\"SKU\",\"WOM-BRD-COR-178\"],[\"Weight\",\"1 kg\"],[\"Collection\",\"Fashion\"]],[[\"Natalie Price\",\"Very happy with my purchase!\",5],[\"Sophia Jones\",\"Highly recommended!\",4],[\"Leo Rivera\",\"Highly recommended!\",4]]]",
+      "name": "کرست چرمی همراه دامن",
+      "description": "کرست چرمی همراه دامن، ست جسورانه و خاصی است که کرستی شیک را با دامنی هماهنگ ترکیب می‌کند و در هر مراسمی جلب توجه می‌کند.",
+      "category": "پوشاک و مد",
+      "tag": "محبوب",
+      "variants": [
+        {
+          "value": "S",
+          "label": "کوچک (S)"
+        },
+        {
+          "value": "M",
+          "label": "متوسط (M)"
+        },
+        {
+          "value": "L",
+          "label": "بزرگ (L)"
+        }
+      ],
+      "specs": [
+        {
+          "key": "SKU",
+          "label": "شناسهٔ کالا",
+          "value": "WOM-BRD-COR-178"
+        },
+        {
+          "key": "Weight",
+          "label": "وزن",
+          "value": "۱ کیلوگرم"
+        },
+        {
+          "key": "Collection",
+          "label": "دسته‌بندی",
+          "value": "پوشاک و مد"
+        }
+      ],
+      "reviews": [
+        {
+          "sourceName": "Natalie Price",
+          "sourceText": "Very happy with my purchase!",
+          "sourceStars": 5,
+          "name": "Natalie Price",
+          "text": "از خریدم خیلی راضی‌ام!"
+        },
+        {
+          "sourceName": "Sophia Jones",
+          "sourceText": "Highly recommended!",
+          "sourceStars": 4,
+          "name": "Sophia Jones",
+          "text": "شدیداً پیشنهادش می‌کنم!"
+        },
+        {
+          "sourceName": "Leo Rivera",
+          "sourceText": "Highly recommended!",
+          "sourceStars": 4,
+          "name": "Leo Rivera",
+          "text": "شدیداً پیشنهادش می‌کنم!"
+        }
+      ]
+    }
+  },
+  {
+    "id": "nv-154",
+    "name": "Black Sun Glasses",
+    "category": "Accessories",
+    "brand": "Fashion Shades",
+    "price": 8607000,
+    "was": 9055000,
+    "stock": 18,
+    "rating": 4.41,
+    "count": 3,
+    "images": [
+      "media/nv-154-0.webp",
+      "media/nv-154-1.webp",
+      "media/nv-154-2.webp"
+    ],
+    "description": "The Black Sun Glasses are a classic and stylish choice, featuring a sleek black frame and tinted lenses. They provide both UV protection and a fashionable look.",
+    "variants": [
+      "Standard"
+    ],
+    "specs": {
+      "SKU": "SUN-FAS-BLA-154",
+      "Weight": "1 kg",
+      "Collection": "Accessories"
+    },
+    "reviews": [
+      {
+        "name": "Jonathan Pierce",
+        "text": "Would not recommend!",
+        "stars": 3
+      },
+      {
+        "name": "Owen Fisher",
+        "text": "Disappointing product!",
+        "stars": 2
+      },
+      {
+        "name": "Samantha Martinez",
+        "text": "Very happy with my purchase!",
+        "stars": 4
+      }
+    ],
+    "tag": "Editor's pick",
+    "fa": {
+      "version": 1,
+      "sourceKey": "[\"Black Sun Glasses\",\"Fashion Shades\",\"Accessories\",\"Editor's pick\",\"The Black Sun Glasses are a classic and stylish choice, featuring a sleek black frame and tinted lenses. They provide both UV protection and a fashionable look.\",[\"Standard\"],[[\"SKU\",\"SUN-FAS-BLA-154\"],[\"Weight\",\"1 kg\"],[\"Collection\",\"Accessories\"]],[[\"Jonathan Pierce\",\"Would not recommend!\",3],[\"Owen Fisher\",\"Disappointing product!\",2],[\"Samantha Martinez\",\"Very happy with my purchase!\",4]]]",
+      "name": "عینک آفتابی مشکی",
+      "description": "عینک آفتابی مشکی انتخابی کلاسیک و شیک با فریم مشکی و عدسی‌های دودی است؛ هم از چشم در برابر اشعهٔ فرابنفش محافظت می‌کند و هم ظاهری مد روز دارد.",
+      "category": "لوازم جانبی",
+      "tag": "منتخب نووا",
+      "variants": [
+        {
+          "value": "Standard",
+          "label": "استاندارد"
+        }
+      ],
+      "specs": [
+        {
+          "key": "SKU",
+          "label": "شناسهٔ کالا",
+          "value": "SUN-FAS-BLA-154"
+        },
+        {
+          "key": "Weight",
+          "label": "وزن",
+          "value": "۱ کیلوگرم"
+        },
+        {
+          "key": "Collection",
+          "label": "دسته‌بندی",
+          "value": "لوازم جانبی"
+        }
+      ],
+      "reviews": [
+        {
+          "sourceName": "Jonathan Pierce",
+          "sourceText": "Would not recommend!",
+          "sourceStars": 3,
+          "name": "Jonathan Pierce",
+          "text": "پیشنهادش نمی‌کنم!"
+        },
+        {
+          "sourceName": "Owen Fisher",
+          "sourceText": "Disappointing product!",
+          "sourceStars": 2,
+          "name": "Owen Fisher",
+          "text": "محصول ناامیدکننده‌ای بود!"
+        },
+        {
+          "sourceName": "Samantha Martinez",
+          "sourceText": "Very happy with my purchase!",
+          "sourceStars": 4,
+          "name": "Samantha Martinez",
+          "text": "از خریدم خیلی راضی‌ام!"
+        }
+      ]
+    }
+  },
+  {
+    "id": "nv-172",
+    "name": "Blue Women's Handbag",
+    "category": "Accessories",
+    "brand": "Fashionista",
+    "price": 14347000,
+    "was": 17470000,
+    "stock": 18,
+    "rating": 2.92,
+    "count": 3,
+    "images": [
+      "media/nv-172-0.webp",
+      "media/nv-172-1.webp",
+      "media/nv-172-2.webp"
+    ],
+    "description": "The Blue Women's Handbag is a stylish and spacious accessory for everyday use. With a vibrant blue color and multiple compartments, it combines fashion and functionality.",
+    "variants": [
+      "Standard"
+    ],
+    "specs": {
+      "SKU": "WOM-FAS-BLU-172",
+      "Weight": "7 kg",
+      "Collection": "Accessories"
+    },
+    "reviews": [
+      {
+        "name": "Grace Perry",
+        "text": "Waste of money!",
+        "stars": 3
+      },
+      {
+        "name": "Evelyn Sanchez",
+        "text": "Not worth the price!",
+        "stars": 3
+      },
+      {
+        "name": "Eli Ward",
+        "text": "Highly impressed!",
+        "stars": 4
+      }
+    ],
+    "tag": "Best seller",
+    "fa": {
+      "version": 1,
+      "sourceKey": "[\"Blue Women's Handbag\",\"Fashionista\",\"Accessories\",\"Best seller\",\"The Blue Women's Handbag is a stylish and spacious accessory for everyday use. With a vibrant blue color and multiple compartments, it combines fashion and functionality.\",[\"Standard\"],[[\"SKU\",\"WOM-FAS-BLU-172\"],[\"Weight\",\"7 kg\"],[\"Collection\",\"Accessories\"]],[[\"Grace Perry\",\"Waste of money!\",3],[\"Evelyn Sanchez\",\"Not worth the price!\",3],[\"Eli Ward\",\"Highly impressed!\",4]]]",
+      "name": "کیف دستی آبی زنانه",
+      "description": "کیف دستی آبی زنانه اکسسوری‌ای شیک و جادار برای استفادهٔ روزمره است؛ رنگ آبی زنده و بخش‌های متعدد آن، زیبایی و کاربرد را کنار هم دارد.",
+      "category": "لوازم جانبی",
+      "tag": "پرفروش",
+      "variants": [
+        {
+          "value": "Standard",
+          "label": "استاندارد"
+        }
+      ],
+      "specs": [
+        {
+          "key": "SKU",
+          "label": "شناسهٔ کالا",
+          "value": "WOM-FAS-BLU-172"
+        },
+        {
+          "key": "Weight",
+          "label": "وزن",
+          "value": "۷ کیلوگرم"
+        },
+        {
+          "key": "Collection",
+          "label": "دسته‌بندی",
+          "value": "لوازم جانبی"
+        }
+      ],
+      "reviews": [
+        {
+          "sourceName": "Grace Perry",
+          "sourceText": "Waste of money!",
+          "sourceStars": 3,
+          "name": "Grace Perry",
+          "text": "پولم هدر رفت!"
+        },
+        {
+          "sourceName": "Evelyn Sanchez",
+          "sourceText": "Not worth the price!",
+          "sourceStars": 3,
+          "name": "Evelyn Sanchez",
+          "text": "به قیمتش نمی‌ارزه!"
+        },
+        {
+          "sourceName": "Eli Ward",
+          "sourceText": "Highly impressed!",
+          "sourceStars": 4,
+          "name": "Eli Ward",
+          "text": "خیلی تحت تأثیر قرار گرفتم!"
+        }
+      ]
+    }
+  },
+  {
+    "id": "nv-93",
+    "name": "Brown Leather Belt Watch",
+    "category": "Accessories",
+    "brand": "Fashion Timepieces",
+    "price": 25830000,
+    "was": 27470000,
+    "stock": 18,
+    "rating": 4.19,
+    "count": 3,
+    "images": [
+      "media/nv-93-0.webp",
+      "media/nv-93-1.webp",
+      "media/nv-93-2.webp"
+    ],
+    "description": "The Brown Leather Belt Watch is a stylish timepiece with a classic design. Featuring a genuine leather strap and a sleek dial, it adds a touch of sophistication to your look.",
+    "variants": [
+      "Standard"
+    ],
+    "specs": {
+      "SKU": "MEN-FAS-BRO-093",
+      "Weight": "10 kg",
+      "Collection": "Accessories"
+    },
+    "reviews": [
+      {
+        "name": "James Garcia",
+        "text": "Very unhappy with my purchase!",
+        "stars": 1
+      },
+      {
+        "name": "Avery Barnes",
+        "text": "Fast shipping!",
+        "stars": 4
+      },
+      {
+        "name": "David Martinez",
+        "text": "Would buy again!",
+        "stars": 4
+      }
+    ],
+    "tag": "New arrival",
+    "fa": {
+      "version": 1,
+      "sourceKey": "[\"Brown Leather Belt Watch\",\"Fashion Timepieces\",\"Accessories\",\"New arrival\",\"The Brown Leather Belt Watch is a stylish timepiece with a classic design. Featuring a genuine leather strap and a sleek dial, it adds a touch of sophistication to your look.\",[\"Standard\"],[[\"SKU\",\"MEN-FAS-BRO-093\"],[\"Weight\",\"10 kg\"],[\"Collection\",\"Accessories\"]],[[\"James Garcia\",\"Very unhappy with my purchase!\",1],[\"Avery Barnes\",\"Fast shipping!\",4],[\"David Martinez\",\"Would buy again!\",4]]]",
+      "name": "ساعت بند چرمی قهوه‌ای",
+      "description": "ساعت بند چرمی قهوه‌ای، ساعتی شیک با طراحی کلاسیک، بند چرم طبیعی و صفحه‌ای ظریف است که به ظاهر شما وقار می‌بخشد.",
+      "category": "لوازم جانبی",
+      "tag": "تازه‌رسیده",
+      "variants": [
+        {
+          "value": "Standard",
+          "label": "استاندارد"
+        }
+      ],
+      "specs": [
+        {
+          "key": "SKU",
+          "label": "شناسهٔ کالا",
+          "value": "MEN-FAS-BRO-093"
+        },
+        {
+          "key": "Weight",
+          "label": "وزن",
+          "value": "۱۰ کیلوگرم"
+        },
+        {
+          "key": "Collection",
+          "label": "دسته‌بندی",
+          "value": "لوازم جانبی"
+        }
+      ],
+      "reviews": [
+        {
+          "sourceName": "James Garcia",
+          "sourceText": "Very unhappy with my purchase!",
+          "sourceStars": 1,
+          "name": "James Garcia",
+          "text": "از خریدم خیلی ناراضی‌ام!"
+        },
+        {
+          "sourceName": "Avery Barnes",
+          "sourceText": "Fast shipping!",
+          "sourceStars": 4,
+          "name": "Avery Barnes",
+          "text": "ارسال سریع بود!"
+        },
+        {
+          "sourceName": "David Martinez",
+          "sourceText": "Would buy again!",
+          "sourceStars": 4,
+          "name": "David Martinez",
+          "text": "دوباره هم می‌خرم!"
+        }
+      ]
+    }
+  },
+  {
+    "id": "nv-155",
+    "name": "Classic Sun Glasses",
+    "category": "Accessories",
+    "brand": "Fashion Shades",
+    "price": 7172000,
+    "was": 7545000,
+    "stock": 1,
+    "rating": 3.86,
+    "count": 3,
+    "images": [
+      "media/nv-155-0.webp",
+      "media/nv-155-1.webp",
+      "media/nv-155-2.webp"
+    ],
+    "description": "The Classic Sun Glasses offer a timeless design with a neutral frame and UV-protected lenses. These sunglasses are versatile and suitable for various occasions.",
+    "variants": [
+      "Standard"
+    ],
+    "specs": {
+      "SKU": "SUN-FAS-CLA-155",
+      "Weight": "8 kg",
+      "Collection": "Accessories"
+    },
+    "reviews": [
+      {
+        "name": "Logan Lee",
+        "text": "Very satisfied!",
+        "stars": 5
+      },
+      {
+        "name": "Jack Ward",
+        "text": "Very dissatisfied!",
+        "stars": 3
+      },
+      {
+        "name": "Julian James",
+        "text": "Very happy with my purchase!",
+        "stars": 4
+      }
+    ],
+    "tag": "Popular",
+    "fa": {
+      "version": 1,
+      "sourceKey": "[\"Classic Sun Glasses\",\"Fashion Shades\",\"Accessories\",\"Popular\",\"The Classic Sun Glasses offer a timeless design with a neutral frame and UV-protected lenses. These sunglasses are versatile and suitable for various occasions.\",[\"Standard\"],[[\"SKU\",\"SUN-FAS-CLA-155\"],[\"Weight\",\"8 kg\"],[\"Collection\",\"Accessories\"]],[[\"Logan Lee\",\"Very satisfied!\",5],[\"Jack Ward\",\"Very dissatisfied!\",3],[\"Julian James\",\"Very happy with my purchase!\",4]]]",
+      "name": "عینک آفتابی کلاسیک",
+      "description": "عینک آفتابی کلاسیک با فریمی خنثی و عدسی‌های محافظ در برابر اشعهٔ فرابنفش، طراحی همیشگی دارد و برای موقعیت‌های مختلف مناسب است.",
+      "category": "لوازم جانبی",
+      "tag": "محبوب",
+      "variants": [
+        {
+          "value": "Standard",
+          "label": "استاندارد"
+        }
+      ],
+      "specs": [
+        {
+          "key": "SKU",
+          "label": "شناسهٔ کالا",
+          "value": "SUN-FAS-CLA-155"
+        },
+        {
+          "key": "Weight",
+          "label": "وزن",
+          "value": "۸ کیلوگرم"
+        },
+        {
+          "key": "Collection",
+          "label": "دسته‌بندی",
+          "value": "لوازم جانبی"
+        }
+      ],
+      "reviews": [
+        {
+          "sourceName": "Logan Lee",
+          "sourceText": "Very satisfied!",
+          "sourceStars": 5,
+          "name": "Logan Lee",
+          "text": "خیلی راضی‌ام!"
+        },
+        {
+          "sourceName": "Jack Ward",
+          "sourceText": "Very dissatisfied!",
+          "sourceStars": 3,
+          "name": "Jack Ward",
+          "text": "خیلی ناراضی‌ام!"
+        },
+        {
+          "sourceName": "Julian James",
+          "sourceText": "Very happy with my purchase!",
+          "sourceStars": 4,
+          "name": "Julian James",
+          "text": "از خریدم خیلی راضی‌ام!"
+        }
+      ]
+    }
+  },
+  {
+    "id": "nv-121",
+    "name": "iPhone 5s",
+    "category": "Smart Devices",
+    "brand": "Apple",
+    "price": 57400000,
+    "was": 65910000,
+    "stock": 18,
+    "rating": 2.83,
+    "count": 3,
+    "images": [
+      "media/nv-121-0.webp",
+      "media/nv-121-1.webp",
+      "media/nv-121-2.webp"
+    ],
+    "description": "The iPhone 5s is a classic smartphone known for its compact design and advanced features during its release. While it's an older model, it still provides a reliable user experience.",
+    "variants": [
+      "Standard"
+    ],
+    "specs": {
+      "SKU": "SMA-APP-IPH-121",
+      "Weight": "2 kg",
+      "Collection": "Smart Devices"
+    },
+    "reviews": [
+      {
+        "name": "Jace Smith",
+        "text": "Highly recommended!",
+        "stars": 5
+      },
+      {
+        "name": "Logan Torres",
+        "text": "Not as described!",
+        "stars": 1
+      },
+      {
+        "name": "Harper Kelly",
+        "text": "Very satisfied!",
+        "stars": 5
+      }
+    ],
+    "tag": "Editor's pick",
+    "fa": {
+      "version": 1,
+      "sourceKey": "[\"iPhone 5s\",\"Apple\",\"Smart Devices\",\"Editor's pick\",\"The iPhone 5s is a classic smartphone known for its compact design and advanced features during its release. While it's an older model, it still provides a reliable user experience.\",[\"Standard\"],[[\"SKU\",\"SMA-APP-IPH-121\"],[\"Weight\",\"2 kg\"],[\"Collection\",\"Smart Devices\"]],[[\"Jace Smith\",\"Highly recommended!\",5],[\"Logan Torres\",\"Not as described!\",1],[\"Harper Kelly\",\"Very satisfied!\",5]]]",
+      "name": "گوشی Apple iPhone 5s",
+      "description": "آیفون 5s گوشی هوشمندی کلاسیک با طراحی جمع‌وجور و امکانات پیشرفتهٔ زمان خودش است؛ با اینکه مدلی قدیمی است، هنوز تجربه‌ای قابل اعتماد ارائه می‌دهد.",
+      "category": "دستگاه‌های هوشمند",
+      "tag": "منتخب نووا",
+      "variants": [
+        {
+          "value": "Standard",
+          "label": "استاندارد"
+        }
+      ],
+      "specs": [
+        {
+          "key": "SKU",
+          "label": "شناسهٔ کالا",
+          "value": "SMA-APP-IPH-121"
+        },
+        {
+          "key": "Weight",
+          "label": "وزن",
+          "value": "۲ کیلوگرم"
+        },
+        {
+          "key": "Collection",
+          "label": "دسته‌بندی",
+          "value": "دستگاه‌های هوشمند"
+        }
+      ],
+      "reviews": [
+        {
+          "sourceName": "Jace Smith",
+          "sourceText": "Highly recommended!",
+          "sourceStars": 5,
+          "name": "Jace Smith",
+          "text": "شدیداً پیشنهادش می‌کنم!"
+        },
+        {
+          "sourceName": "Logan Torres",
+          "sourceText": "Not as described!",
+          "sourceStars": 1,
+          "name": "Logan Torres",
+          "text": "مثل توضیحاتش نبود!"
+        },
+        {
+          "sourceName": "Harper Kelly",
+          "sourceText": "Very satisfied!",
+          "sourceStars": 5,
+          "name": "Harper Kelly",
+          "text": "خیلی راضی‌ام!"
+        }
+      ]
+    }
+  },
+  {
+    "id": "nv-122",
+    "name": "iPhone 6",
+    "category": "Smart Devices",
+    "brand": "Apple",
+    "price": 86100000,
+    "was": 92270000,
+    "stock": 18,
+    "rating": 3.41,
+    "count": 3,
+    "images": [
+      "media/nv-122-0.webp",
+      "media/nv-122-1.webp",
+      "media/nv-122-2.webp"
+    ],
+    "description": "The iPhone 6 is a stylish and capable smartphone with a larger display and improved performance. It introduced new features and design elements, making it a popular choice in its time.",
+    "variants": [
+      "Standard"
+    ],
+    "specs": {
+      "SKU": "SMA-APP-IPH-122",
+      "Weight": "7 kg",
+      "Collection": "Smart Devices"
+    },
+    "reviews": [
+      {
+        "name": "Stella Morris",
+        "text": "Disappointing product!",
+        "stars": 3
+      },
+      {
+        "name": "Nolan Gonzalez",
+        "text": "Excellent quality!",
+        "stars": 4
+      },
+      {
+        "name": "Benjamin Foster",
+        "text": "Great value for money!",
+        "stars": 5
+      }
+    ],
+    "tag": "Best seller",
+    "fa": {
+      "version": 1,
+      "sourceKey": "[\"iPhone 6\",\"Apple\",\"Smart Devices\",\"Best seller\",\"The iPhone 6 is a stylish and capable smartphone with a larger display and improved performance. It introduced new features and design elements, making it a popular choice in its time.\",[\"Standard\"],[[\"SKU\",\"SMA-APP-IPH-122\"],[\"Weight\",\"7 kg\"],[\"Collection\",\"Smart Devices\"]],[[\"Stella Morris\",\"Disappointing product!\",3],[\"Nolan Gonzalez\",\"Excellent quality!\",4],[\"Benjamin Foster\",\"Great value for money!\",5]]]",
+      "name": "گوشی Apple iPhone 6",
+      "description": "آیفون 6 گوشی هوشمندی شیک و توانمند با نمایشگر بزرگ‌تر و عملکرد بهتر است؛ امکانات و طراحی تازه‌اش آن را در زمان خودش محبوب کرد.",
+      "category": "دستگاه‌های هوشمند",
+      "tag": "پرفروش",
+      "variants": [
+        {
+          "value": "Standard",
+          "label": "استاندارد"
+        }
+      ],
+      "specs": [
+        {
+          "key": "SKU",
+          "label": "شناسهٔ کالا",
+          "value": "SMA-APP-IPH-122"
+        },
+        {
+          "key": "Weight",
+          "label": "وزن",
+          "value": "۷ کیلوگرم"
+        },
+        {
+          "key": "Collection",
+          "label": "دسته‌بندی",
+          "value": "دستگاه‌های هوشمند"
+        }
+      ],
+      "reviews": [
+        {
+          "sourceName": "Stella Morris",
+          "sourceText": "Disappointing product!",
+          "sourceStars": 3,
+          "name": "Stella Morris",
+          "text": "محصول ناامیدکننده‌ای بود!"
+        },
+        {
+          "sourceName": "Nolan Gonzalez",
+          "sourceText": "Excellent quality!",
+          "sourceStars": 4,
+          "name": "Nolan Gonzalez",
+          "text": "کیفیت عالی!"
+        },
+        {
+          "sourceName": "Benjamin Foster",
+          "sourceText": "Great value for money!",
+          "sourceStars": 5,
+          "name": "Benjamin Foster",
+          "text": "نسبت به قیمتش عالیه!"
+        }
+      ]
+    }
+  },
+  {
+    "id": "nv-123",
+    "name": "iPhone 13 Pro",
+    "category": "Smart Devices",
+    "brand": "Apple",
+    "price": 315700000,
+    "was": 348340000,
+    "stock": 18,
+    "rating": 4.12,
+    "count": 3,
+    "images": [
+      "media/nv-123-0.webp",
+      "media/nv-123-1.webp",
+      "media/nv-123-2.webp"
+    ],
+    "description": "The iPhone 13 Pro is a cutting-edge smartphone with a powerful camera system, high-performance chip, and stunning display. It offers advanced features for users who demand top-notch technology.",
+    "variants": [
+      "Standard"
+    ],
+    "specs": {
+      "SKU": "SMA-APP-IPH-123",
+      "Weight": "8 kg",
+      "Collection": "Smart Devices"
+    },
+    "reviews": [
+      {
+        "name": "Christian Perez",
+        "text": "Would buy again!",
+        "stars": 5
+      },
+      {
+        "name": "Liam Gonzalez",
+        "text": "Not worth the price!",
+        "stars": 3
+      },
+      {
+        "name": "Tristan Scott",
+        "text": "Very satisfied!",
+        "stars": 5
+      }
+    ],
+    "tag": "New arrival",
+    "fa": {
+      "version": 1,
+      "sourceKey": "[\"iPhone 13 Pro\",\"Apple\",\"Smart Devices\",\"New arrival\",\"The iPhone 13 Pro is a cutting-edge smartphone with a powerful camera system, high-performance chip, and stunning display. It offers advanced features for users who demand top-notch technology.\",[\"Standard\"],[[\"SKU\",\"SMA-APP-IPH-123\"],[\"Weight\",\"8 kg\"],[\"Collection\",\"Smart Devices\"]],[[\"Christian Perez\",\"Would buy again!\",5],[\"Liam Gonzalez\",\"Not worth the price!\",3],[\"Tristan Scott\",\"Very satisfied!\",5]]]",
+      "name": "گوشی Apple iPhone 13 Pro",
+      "description": "آیفون 13 پرو گوشی هوشمندی پیشرفته با سیستم دوربین قدرتمند، تراشهٔ پرسرعت و نمایشگر چشم‌نواز است؛ برای کسانی که بهترین فناوری را می‌خواهند.",
+      "category": "دستگاه‌های هوشمند",
+      "tag": "تازه‌رسیده",
+      "variants": [
+        {
+          "value": "Standard",
+          "label": "استاندارد"
+        }
+      ],
+      "specs": [
+        {
+          "key": "SKU",
+          "label": "شناسهٔ کالا",
+          "value": "SMA-APP-IPH-123"
+        },
+        {
+          "key": "Weight",
+          "label": "وزن",
+          "value": "۸ کیلوگرم"
+        },
+        {
+          "key": "Collection",
+          "label": "دسته‌بندی",
+          "value": "دستگاه‌های هوشمند"
+        }
+      ],
+      "reviews": [
+        {
+          "sourceName": "Christian Perez",
+          "sourceText": "Would buy again!",
+          "sourceStars": 5,
+          "name": "Christian Perez",
+          "text": "دوباره هم می‌خرم!"
+        },
+        {
+          "sourceName": "Liam Gonzalez",
+          "sourceText": "Not worth the price!",
+          "sourceStars": 3,
+          "name": "Liam Gonzalez",
+          "text": "به قیمتش نمی‌ارزه!"
+        },
+        {
+          "sourceName": "Tristan Scott",
+          "sourceText": "Very satisfied!",
+          "sourceStars": 5,
+          "name": "Tristan Scott",
+          "text": "خیلی راضی‌ام!"
+        }
+      ]
+    }
+  },
+  {
+    "id": "nv-161",
+    "name": "Samsung Galaxy Tab White",
+    "category": "Smart Devices",
+    "brand": "Samsung",
+    "price": 100450000,
+    "was": 122800000,
+    "stock": 18,
+    "rating": 3.72,
+    "count": 3,
+    "images": [
+      "media/nv-161-0.webp",
+      "media/nv-161-1.webp",
+      "media/nv-161-2.webp"
+    ],
+    "description": "The Samsung Galaxy Tab in White is a sleek and versatile Android tablet. With a vibrant display, long-lasting battery, and a range of features, it offers a great user experience for various tasks.",
+    "variants": [
+      "Standard"
+    ],
+    "specs": {
+      "SKU": "TAB-SAM-SAM-161",
+      "Weight": "5 kg",
+      "Collection": "Smart Devices"
+    },
+    "reviews": [
+      {
+        "name": "Max Russell",
+        "text": "Waste of money!",
+        "stars": 1
+      },
+      {
+        "name": "Lincoln Kelly",
+        "text": "Poor quality!",
+        "stars": 2
+      },
+      {
+        "name": "Elena Long",
+        "text": "Very satisfied!",
+        "stars": 4
+      }
+    ],
+    "tag": "Popular",
+    "fa": {
+      "version": 1,
+      "sourceKey": "[\"Samsung Galaxy Tab White\",\"Samsung\",\"Smart Devices\",\"Popular\",\"The Samsung Galaxy Tab in White is a sleek and versatile Android tablet. With a vibrant display, long-lasting battery, and a range of features, it offers a great user experience for various tasks.\",[\"Standard\"],[[\"SKU\",\"TAB-SAM-SAM-161\"],[\"Weight\",\"5 kg\"],[\"Collection\",\"Smart Devices\"]],[[\"Max Russell\",\"Waste of money!\",1],[\"Lincoln Kelly\",\"Poor quality!\",2],[\"Elena Long\",\"Very satisfied!\",4]]]",
+      "name": "تبلت Samsung Galaxy Tab سفید",
+      "description": "گلکسی تب سفید، تبلت اندرویدی شیک و چندکارهٔ سامسونگ با نمایشگر زنده، باتری بادوام و امکانات متنوع است و برای کارهای مختلف تجربه‌ای عالی می‌دهد.",
+      "category": "دستگاه‌های هوشمند",
+      "tag": "محبوب",
+      "variants": [
+        {
+          "value": "Standard",
+          "label": "استاندارد"
+        }
+      ],
+      "specs": [
+        {
+          "key": "SKU",
+          "label": "شناسهٔ کالا",
+          "value": "TAB-SAM-SAM-161"
+        },
+        {
+          "key": "Weight",
+          "label": "وزن",
+          "value": "۵ کیلوگرم"
+        },
+        {
+          "key": "Collection",
+          "label": "دسته‌بندی",
+          "value": "دستگاه‌های هوشمند"
+        }
+      ],
+      "reviews": [
+        {
+          "sourceName": "Max Russell",
+          "sourceText": "Waste of money!",
+          "sourceStars": 1,
+          "name": "Max Russell",
+          "text": "پولم هدر رفت!"
+        },
+        {
+          "sourceName": "Lincoln Kelly",
+          "sourceText": "Poor quality!",
+          "sourceStars": 2,
+          "name": "Lincoln Kelly",
+          "text": "کیفیت پایینی داشت!"
+        },
+        {
+          "sourceName": "Elena Long",
+          "sourceText": "Very satisfied!",
+          "sourceStars": 4,
+          "name": "Elena Long",
+          "text": "خیلی راضی‌ام!"
+        }
+      ]
+    }
+  },
+  {
+    "id": "nv-43",
+    "name": "Decoration Swing",
+    "category": "Lifestyle",
+    "brand": "NOVA Selection",
+    "price": 17217000,
+    "was": 19218000,
+    "stock": 18,
+    "rating": 3.16,
+    "count": 3,
+    "images": [
+      "media/nv-43-0.webp",
+      "media/nv-43-1.webp",
+      "media/nv-43-2.webp"
+    ],
+    "description": "The Decoration Swing is a charming addition to your home decor. Crafted with intricate details, it adds a touch of elegance and whimsy to any room.",
+    "variants": [
+      "Standard"
+    ],
+    "specs": {
+      "SKU": "HOM-BRD-DEC-043",
+      "Weight": "4 kg",
+      "Collection": "Lifestyle"
+    },
+    "reviews": [
+      {
+        "name": "Daniel Cook",
+        "text": "Would not buy again!",
+        "stars": 1
+      },
+      {
+        "name": "Hunter Gordon",
+        "text": "Poor quality!",
+        "stars": 2
+      },
+      {
+        "name": "Stella Morris",
+        "text": "Very unhappy with my purchase!",
+        "stars": 3
+      }
+    ],
+    "tag": "Editor's pick",
+    "fa": {
+      "version": 1,
+      "sourceKey": "[\"Decoration Swing\",\"NOVA Selection\",\"Lifestyle\",\"Editor's pick\",\"The Decoration Swing is a charming addition to your home decor. Crafted with intricate details, it adds a touch of elegance and whimsy to any room.\",[\"Standard\"],[[\"SKU\",\"HOM-BRD-DEC-043\"],[\"Weight\",\"4 kg\"],[\"Collection\",\"Lifestyle\"]],[[\"Daniel Cook\",\"Would not buy again!\",1],[\"Hunter Gordon\",\"Poor quality!\",2],[\"Stella Morris\",\"Very unhappy with my purchase!\",3]]]",
+      "name": "تاب تزئینی دکوراسیون",
+      "description": "تاب تزئینی، افزوده‌ای دلنشین به دکور خانه است؛ با جزئیات ظریفش به هر اتاقی ظرافت و حال‌وهوایی شاد می‌بخشد.",
+      "category": "سبک زندگی",
+      "tag": "منتخب نووا",
+      "variants": [
+        {
+          "value": "Standard",
+          "label": "استاندارد"
+        }
+      ],
+      "specs": [
+        {
+          "key": "SKU",
+          "label": "شناسهٔ کالا",
+          "value": "HOM-BRD-DEC-043"
+        },
+        {
+          "key": "Weight",
+          "label": "وزن",
+          "value": "۴ کیلوگرم"
+        },
+        {
+          "key": "Collection",
+          "label": "دسته‌بندی",
+          "value": "سبک زندگی"
+        }
+      ],
+      "reviews": [
+        {
+          "sourceName": "Daniel Cook",
+          "sourceText": "Would not buy again!",
+          "sourceStars": 1,
+          "name": "Daniel Cook",
+          "text": "دوباره نمی‌خرم!"
+        },
+        {
+          "sourceName": "Hunter Gordon",
+          "sourceText": "Poor quality!",
+          "sourceStars": 2,
+          "name": "Hunter Gordon",
+          "text": "کیفیت پایینی داشت!"
+        },
+        {
+          "sourceName": "Stella Morris",
+          "sourceText": "Very unhappy with my purchase!",
+          "sourceStars": 3,
+          "name": "Stella Morris",
+          "text": "از خریدم خیلی ناراضی‌ام!"
+        }
+      ]
+    }
+  },
+  {
+    "id": "nv-48",
+    "name": "Bamboo Spatula",
+    "category": "Lifestyle",
+    "brand": "NOVA Selection",
+    "price": 2293000,
+    "was": 2359000,
+    "stock": 18,
+    "rating": 3.27,
+    "count": 3,
+    "images": [
+      "media/nv-48-0.webp"
+    ],
+    "description": "The Bamboo Spatula is a versatile kitchen tool made from eco-friendly bamboo. Ideal for flipping, stirring, and serving various dishes.",
+    "variants": [
+      "Standard"
+    ],
+    "specs": {
+      "SKU": "KIT-BRD-BAM-048",
+      "Weight": "3 kg",
+      "Collection": "Lifestyle"
+    },
+    "reviews": [
+      {
+        "name": "Lucas Ramirez",
+        "text": "Awesome product!",
+        "stars": 5
+      },
+      {
+        "name": "Caleb Perkins",
+        "text": "Highly recommended!",
+        "stars": 5
+      },
+      {
+        "name": "Nolan Gonzalez",
+        "text": "Highly recommended!",
+        "stars": 4
+      }
+    ],
+    "tag": "Best seller",
+    "fa": {
+      "version": 1,
+      "sourceKey": "[\"Bamboo Spatula\",\"NOVA Selection\",\"Lifestyle\",\"Best seller\",\"The Bamboo Spatula is a versatile kitchen tool made from eco-friendly bamboo. Ideal for flipping, stirring, and serving various dishes.\",[\"Standard\"],[[\"SKU\",\"KIT-BRD-BAM-048\"],[\"Weight\",\"3 kg\"],[\"Collection\",\"Lifestyle\"]],[[\"Lucas Ramirez\",\"Awesome product!\",5],[\"Caleb Perkins\",\"Highly recommended!\",5],[\"Nolan Gonzalez\",\"Highly recommended!\",4]]]",
+      "name": "کفگیر بامبو",
+      "description": "کفگیر بامبو ابزار آشپزخانه‌ای چندکاره از بامبوی دوستدار محیط زیست است؛ مناسب برگرداندن، هم‌زدن و سرو غذاهای مختلف.",
+      "category": "سبک زندگی",
+      "tag": "پرفروش",
+      "variants": [
+        {
+          "value": "Standard",
+          "label": "استاندارد"
+        }
+      ],
+      "specs": [
+        {
+          "key": "SKU",
+          "label": "شناسهٔ کالا",
+          "value": "KIT-BRD-BAM-048"
+        },
+        {
+          "key": "Weight",
+          "label": "وزن",
+          "value": "۳ کیلوگرم"
+        },
+        {
+          "key": "Collection",
+          "label": "دسته‌بندی",
+          "value": "سبک زندگی"
+        }
+      ],
+      "reviews": [
+        {
+          "sourceName": "Lucas Ramirez",
+          "sourceText": "Awesome product!",
+          "sourceStars": 5,
+          "name": "Lucas Ramirez",
+          "text": "محصول فوق‌العاده‌ایه!"
+        },
+        {
+          "sourceName": "Caleb Perkins",
+          "sourceText": "Highly recommended!",
+          "sourceStars": 5,
+          "name": "Caleb Perkins",
+          "text": "شدیداً پیشنهادش می‌کنم!"
+        },
+        {
+          "sourceName": "Nolan Gonzalez",
+          "sourceText": "Highly recommended!",
+          "sourceStars": 4,
+          "name": "Nolan Gonzalez",
+          "text": "شدیداً پیشنهادش می‌کنم!"
+        }
+      ]
+    }
+  },
+  {
+    "id": "nv-44",
+    "name": "Family Tree Photo Frame",
+    "category": "Lifestyle",
+    "brand": "NOVA Selection",
+    "price": 8607000,
+    "was": 10111000,
+    "stock": 18,
+    "rating": 4.53,
+    "count": 3,
+    "images": [
+      "media/nv-44-0.webp"
+    ],
+    "description": "The Family Tree Photo Frame is a sentimental and stylish way to display your cherished family memories. With multiple photo slots, it tells the story of your loved ones.",
+    "variants": [
+      "Standard"
+    ],
+    "specs": {
+      "SKU": "HOM-BRD-FAM-044",
+      "Weight": "1 kg",
+      "Collection": "Lifestyle"
+    },
+    "reviews": [
+      {
+        "name": "Oscar Powers",
+        "text": "Highly impressed!",
+        "stars": 4
+      },
+      {
+        "name": "Austin Hudson",
+        "text": "Excellent quality!",
+        "stars": 5
+      },
+      {
+        "name": "Luke Cooper",
+        "text": "Very dissatisfied!",
+        "stars": 2
+      }
+    ],
+    "tag": "New arrival",
+    "fa": {
+      "version": 1,
+      "sourceKey": "[\"Family Tree Photo Frame\",\"NOVA Selection\",\"Lifestyle\",\"New arrival\",\"The Family Tree Photo Frame is a sentimental and stylish way to display your cherished family memories. With multiple photo slots, it tells the story of your loved ones.\",[\"Standard\"],[[\"SKU\",\"HOM-BRD-FAM-044\"],[\"Weight\",\"1 kg\"],[\"Collection\",\"Lifestyle\"]],[[\"Oscar Powers\",\"Highly impressed!\",4],[\"Austin Hudson\",\"Excellent quality!\",5],[\"Luke Cooper\",\"Very dissatisfied!\",2]]]",
+      "name": "قاب عکس درخت خانواده",
+      "description": "قاب عکس درخت خانواده راهی احساسی و شیک برای نمایش خاطرات عزیز خانوادگی است؛ با چند جای عکس، داستان عزیزانتان را روایت می‌کند.",
+      "category": "سبک زندگی",
+      "tag": "تازه‌رسیده",
+      "variants": [
+        {
+          "value": "Standard",
+          "label": "استاندارد"
+        }
+      ],
+      "specs": [
+        {
+          "key": "SKU",
+          "label": "شناسهٔ کالا",
+          "value": "HOM-BRD-FAM-044"
+        },
+        {
+          "key": "Weight",
+          "label": "وزن",
+          "value": "۱ کیلوگرم"
+        },
+        {
+          "key": "Collection",
+          "label": "دسته‌بندی",
+          "value": "سبک زندگی"
+        }
+      ],
+      "reviews": [
+        {
+          "sourceName": "Oscar Powers",
+          "sourceText": "Highly impressed!",
+          "sourceStars": 4,
+          "name": "Oscar Powers",
+          "text": "خیلی تحت تأثیر قرار گرفتم!"
+        },
+        {
+          "sourceName": "Austin Hudson",
+          "sourceText": "Excellent quality!",
+          "sourceStars": 5,
+          "name": "Austin Hudson",
+          "text": "کیفیت عالی!"
+        },
+        {
+          "sourceName": "Luke Cooper",
+          "sourceText": "Very dissatisfied!",
+          "sourceStars": 2,
+          "name": "Luke Cooper",
+          "text": "خیلی ناراضی‌ام!"
+        }
+      ]
+    }
+  },
+  {
+    "id": "nv-49",
+    "name": "Black Aluminium Cup",
+    "category": "Lifestyle",
+    "brand": "NOVA Selection",
+    "price": 1719000,
+    "was": 2038000,
+    "stock": 18,
+    "rating": 4.46,
+    "count": 3,
+    "images": [
+      "media/nv-49-0.webp",
+      "media/nv-49-1.webp"
+    ],
+    "description": "The Black Aluminium Cup is a stylish and durable cup suitable for both hot and cold beverages. Its sleek black design adds a modern touch to your drinkware collection.",
+    "variants": [
+      "Standard"
+    ],
+    "specs": {
+      "SKU": "KIT-BRD-BLA-049",
+      "Weight": "7 kg",
+      "Collection": "Lifestyle"
+    },
+    "reviews": [
+      {
+        "name": "Alexander Hernandez",
+        "text": "Very disappointed!",
+        "stars": 3
+      },
+      {
+        "name": "Aurora Rodriguez",
+        "text": "Great value for money!",
+        "stars": 5
+      },
+      {
+        "name": "Benjamin Foster",
+        "text": "Not worth the price!",
+        "stars": 1
+      }
+    ],
+    "tag": "Popular",
+    "fa": {
+      "version": 1,
+      "sourceKey": "[\"Black Aluminium Cup\",\"NOVA Selection\",\"Lifestyle\",\"Popular\",\"The Black Aluminium Cup is a stylish and durable cup suitable for both hot and cold beverages. Its sleek black design adds a modern touch to your drinkware collection.\",[\"Standard\"],[[\"SKU\",\"KIT-BRD-BLA-049\"],[\"Weight\",\"7 kg\"],[\"Collection\",\"Lifestyle\"]],[[\"Alexander Hernandez\",\"Very disappointed!\",3],[\"Aurora Rodriguez\",\"Great value for money!\",5],[\"Benjamin Foster\",\"Not worth the price!\",1]]]",
+      "name": "لیوان آلومینیومی مشکی",
+      "description": "لیوان آلومینیومی مشکی، لیوانی شیک و بادوام برای نوشیدنی‌های گرم و سرد است و طراحی مشکی آن جلوه‌ای مدرن به مجموعهٔ نوشیدنی شما می‌دهد.",
+      "category": "سبک زندگی",
+      "tag": "محبوب",
+      "variants": [
+        {
+          "value": "Standard",
+          "label": "استاندارد"
+        }
+      ],
+      "specs": [
+        {
+          "key": "SKU",
+          "label": "شناسهٔ کالا",
+          "value": "KIT-BRD-BLA-049"
+        },
+        {
+          "key": "Weight",
+          "label": "وزن",
+          "value": "۷ کیلوگرم"
+        },
+        {
+          "key": "Collection",
+          "label": "دسته‌بندی",
+          "value": "سبک زندگی"
+        }
+      ],
+      "reviews": [
+        {
+          "sourceName": "Alexander Hernandez",
+          "sourceText": "Very disappointed!",
+          "sourceStars": 3,
+          "name": "Alexander Hernandez",
+          "text": "خیلی ناامید شدم!"
+        },
+        {
+          "sourceName": "Aurora Rodriguez",
+          "sourceText": "Great value for money!",
+          "sourceStars": 5,
+          "name": "Aurora Rodriguez",
+          "text": "نسبت به قیمتش عالیه!"
+        },
+        {
+          "sourceName": "Benjamin Foster",
+          "sourceText": "Not worth the price!",
+          "sourceStars": 1,
+          "name": "Benjamin Foster",
+          "text": "به قیمتش نمی‌ارزه!"
+        }
+      ]
+    }
+  },
+  {
+    "id": "game-620",
+    "name": "Portal 2",
+    "brand": "Valve",
+    "category": "Gaming",
+    "price": 2867000,
+    "was": 3585000,
+    "stock": 10,
+    "rating": 4,
+    "count": 1,
+    "images": [
+      "media/game-620-0.jpg"
+    ],
+    "variants": [
+      "PC digital"
+    ],
+    "description": "Portal 2 by Valve. Explore the puzzle shelf in the NOVA games collection. This demo does not issue a game key.",
+    "specs": {
+      "Platform": "PC",
+      "Genre": "Puzzle",
+      "Delivery": "Digital demo"
+    },
+    "reviews": [
+      {
+        "name": "Demo player",
+        "text": "A memorable addition to my games library.",
+        "stars": 4
+      }
+    ],
+    "tag": "Editor's pick",
+    "fa": {
+      "version": 1,
+      "sourceKey": "[\"Portal 2\",\"Valve\",\"Gaming\",\"Editor's pick\",\"Portal 2 by Valve. Explore the puzzle shelf in the NOVA games collection. This demo does not issue a game key.\",[\"PC digital\"],[[\"Platform\",\"PC\"],[\"Genre\",\"Puzzle\"],[\"Delivery\",\"Digital demo\"]],[[\"Demo player\",\"A memorable addition to my games library.\",4]]]",
+      "name": "بازی معمایی Portal 2",
+      "description": "«Portal 2» ساختهٔ Valve است. آن را در بخش بازی‌های معمایی نووا ببینید. این فروشگاه آزمایشی کد فعال‌سازی بازی صادر نمی‌کند.",
+      "category": "بازی و سرگرمی",
+      "tag": "منتخب نووا",
+      "variants": [
+        {
+          "value": "PC digital",
+          "label": "نسخهٔ دیجیتال رایانه"
+        }
+      ],
+      "specs": [
+        {
+          "key": "Platform",
+          "label": "پلتفرم",
+          "value": "رایانه"
+        },
+        {
+          "key": "Genre",
+          "label": "سبک",
+          "value": "معمایی"
+        },
+        {
+          "key": "Delivery",
+          "label": "نوع تحویل",
+          "value": "نسخهٔ دیجیتال آزمایشی"
+        }
+      ],
+      "reviews": [
+        {
+          "sourceName": "Demo player",
+          "sourceText": "A memorable addition to my games library.",
+          "sourceStars": 4,
+          "name": "بازیکن آزمایشی",
+          "text": "این بازی یکی از تجربه‌های به‌یادماندنی مجموعهٔ بازی‌هایم بود."
+        }
+      ]
+    },
+    "digital": true
+  },
+  {
+    "id": "game-1145360",
+    "name": "Hades",
+    "brand": "Supergiant Games",
+    "category": "Gaming",
+    "price": 7172000,
+    "was": 8966000,
+    "stock": 10,
+    "rating": 4,
+    "count": 1,
+    "images": [
+      "media/game-1145360-0.jpg"
+    ],
+    "variants": [
+      "PC digital"
+    ],
+    "description": "Hades by Supergiant Games. Explore the action shelf in the NOVA games collection. This demo does not issue a game key.",
+    "specs": {
+      "Platform": "PC",
+      "Genre": "Action",
+      "Delivery": "Digital demo"
+    },
+    "reviews": [
+      {
+        "name": "Demo player",
+        "text": "A memorable addition to my games library.",
+        "stars": 4
+      }
+    ],
+    "tag": "Editor's pick",
+    "fa": {
+      "version": 1,
+      "sourceKey": "[\"Hades\",\"Supergiant Games\",\"Gaming\",\"Editor's pick\",\"Hades by Supergiant Games. Explore the action shelf in the NOVA games collection. This demo does not issue a game key.\",[\"PC digital\"],[[\"Platform\",\"PC\"],[\"Genre\",\"Action\"],[\"Delivery\",\"Digital demo\"]],[[\"Demo player\",\"A memorable addition to my games library.\",4]]]",
+      "name": "بازی اکشن Hades",
+      "description": "«Hades» ساختهٔ Supergiant Games است. آن را در بخش بازی‌های اکشن نووا ببینید. این فروشگاه آزمایشی کد فعال‌سازی بازی صادر نمی‌کند.",
+      "category": "بازی و سرگرمی",
+      "tag": "منتخب نووا",
+      "variants": [
+        {
+          "value": "PC digital",
+          "label": "نسخهٔ دیجیتال رایانه"
+        }
+      ],
+      "specs": [
+        {
+          "key": "Platform",
+          "label": "پلتفرم",
+          "value": "رایانه"
+        },
+        {
+          "key": "Genre",
+          "label": "سبک",
+          "value": "اکشن"
+        },
+        {
+          "key": "Delivery",
+          "label": "نوع تحویل",
+          "value": "نسخهٔ دیجیتال آزمایشی"
+        }
+      ],
+      "reviews": [
+        {
+          "sourceName": "Demo player",
+          "sourceText": "A memorable addition to my games library.",
+          "sourceStars": 4,
+          "name": "بازیکن آزمایشی",
+          "text": "این بازی یکی از تجربه‌های به‌یادماندنی مجموعهٔ بازی‌هایم بود."
+        }
+      ]
+    },
+    "digital": true
+  },
+  {
+    "id": "game-413150",
+    "name": "Stardew Valley",
+    "brand": "ConcernedApe",
+    "category": "Gaming",
+    "price": 4302000,
+    "was": 5378000,
+    "stock": 10,
+    "rating": 4,
+    "count": 1,
+    "images": [
+      "media/game-413150-0.jpg"
+    ],
+    "variants": [
+      "PC digital"
+    ],
+    "description": "Stardew Valley by ConcernedApe. Explore the simulation shelf in the NOVA games collection. This demo does not issue a game key.",
+    "specs": {
+      "Platform": "PC",
+      "Genre": "Simulation",
+      "Delivery": "Digital demo"
+    },
+    "reviews": [
+      {
+        "name": "Demo player",
+        "text": "A memorable addition to my games library.",
+        "stars": 4
+      }
+    ],
+    "tag": "Editor's pick",
+    "fa": {
+      "version": 1,
+      "sourceKey": "[\"Stardew Valley\",\"ConcernedApe\",\"Gaming\",\"Editor's pick\",\"Stardew Valley by ConcernedApe. Explore the simulation shelf in the NOVA games collection. This demo does not issue a game key.\",[\"PC digital\"],[[\"Platform\",\"PC\"],[\"Genre\",\"Simulation\"],[\"Delivery\",\"Digital demo\"]],[[\"Demo player\",\"A memorable addition to my games library.\",4]]]",
+      "name": "بازی شبیه‌سازی Stardew Valley",
+      "description": "«Stardew Valley» ساختهٔ ConcernedApe است. آن را در بخش بازی‌های شبیه‌سازی نووا ببینید. این فروشگاه آزمایشی کد فعال‌سازی بازی صادر نمی‌کند.",
+      "category": "بازی و سرگرمی",
+      "tag": "منتخب نووا",
+      "variants": [
+        {
+          "value": "PC digital",
+          "label": "نسخهٔ دیجیتال رایانه"
+        }
+      ],
+      "specs": [
+        {
+          "key": "Platform",
+          "label": "پلتفرم",
+          "value": "رایانه"
+        },
+        {
+          "key": "Genre",
+          "label": "سبک",
+          "value": "شبیه‌سازی"
+        },
+        {
+          "key": "Delivery",
+          "label": "نوع تحویل",
+          "value": "نسخهٔ دیجیتال آزمایشی"
+        }
+      ],
+      "reviews": [
+        {
+          "sourceName": "Demo player",
+          "sourceText": "A memorable addition to my games library.",
+          "sourceStars": 4,
+          "name": "بازیکن آزمایشی",
+          "text": "این بازی یکی از تجربه‌های به‌یادماندنی مجموعهٔ بازی‌هایم بود."
+        }
+      ]
+    },
+    "digital": true
+  },
+  {
+    "id": "game-367520",
+    "name": "Hollow Knight",
+    "brand": "Team Cherry",
+    "category": "Gaming",
+    "price": 4302000,
+    "was": 5378000,
+    "stock": 10,
+    "rating": 4,
+    "count": 1,
+    "images": [
+      "media/game-367520-0.jpg"
+    ],
+    "variants": [
+      "PC digital"
+    ],
+    "description": "Hollow Knight by Team Cherry. Explore the adventure shelf in the NOVA games collection. This demo does not issue a game key.",
+    "specs": {
+      "Platform": "PC",
+      "Genre": "Adventure",
+      "Delivery": "Digital demo"
+    },
+    "reviews": [
+      {
+        "name": "Demo player",
+        "text": "A memorable addition to my games library.",
+        "stars": 4
+      }
+    ],
+    "tag": "Editor's pick",
+    "fa": {
+      "version": 1,
+      "sourceKey": "[\"Hollow Knight\",\"Team Cherry\",\"Gaming\",\"Editor's pick\",\"Hollow Knight by Team Cherry. Explore the adventure shelf in the NOVA games collection. This demo does not issue a game key.\",[\"PC digital\"],[[\"Platform\",\"PC\"],[\"Genre\",\"Adventure\"],[\"Delivery\",\"Digital demo\"]],[[\"Demo player\",\"A memorable addition to my games library.\",4]]]",
+      "name": "بازی ماجراجویی Hollow Knight",
+      "description": "«Hollow Knight» ساختهٔ Team Cherry است. آن را در بخش بازی‌های ماجراجویی نووا ببینید. این فروشگاه آزمایشی کد فعال‌سازی بازی صادر نمی‌کند.",
+      "category": "بازی و سرگرمی",
+      "tag": "منتخب نووا",
+      "variants": [
+        {
+          "value": "PC digital",
+          "label": "نسخهٔ دیجیتال رایانه"
+        }
+      ],
+      "specs": [
+        {
+          "key": "Platform",
+          "label": "پلتفرم",
+          "value": "رایانه"
+        },
+        {
+          "key": "Genre",
+          "label": "سبک",
+          "value": "ماجراجویی"
+        },
+        {
+          "key": "Delivery",
+          "label": "نوع تحویل",
+          "value": "نسخهٔ دیجیتال آزمایشی"
+        }
+      ],
+      "reviews": [
+        {
+          "sourceName": "Demo player",
+          "sourceText": "A memorable addition to my games library.",
+          "sourceStars": 4,
+          "name": "بازیکن آزمایشی",
+          "text": "این بازی یکی از تجربه‌های به‌یادماندنی مجموعهٔ بازی‌هایم بود."
+        }
+      ]
+    },
+    "digital": true
+  }
+]
